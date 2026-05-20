@@ -53,10 +53,10 @@ const TrackingModal: React.FC<TrackingModalProps> = ({ carrier, onClose }) => {
                             <button
                                 key={index}
                                 onClick={() => handleVisitSite(url)}
-                                className="w-full bg-teal-600 text-white py-3 px-4 rounded-xl font-medium hover:bg-teal-700 transition-colors flex items-center justify-center gap-2"
+                                className="w-full bg-teal-600 text-white py-3 px-4 rounded-xl font-medium hover:bg-teal-700 transition-colors flex items-center justify-center gap-2 text-sm"
                             >
-                                <ExternalLink size={18} />
-                                {trackingUrls.length > 1 ? `Visit Tracking Site ${index + 1}` : 'Visit Tracking Site'}
+                                <ExternalLink size={18} className="shrink-0" />
+                                <span className="truncate">{url}</span>
                             </button>
                         ))}
                     </div>
