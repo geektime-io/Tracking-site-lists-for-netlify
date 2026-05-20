@@ -15,8 +15,8 @@ export const CARRIERS: Carrier[] = [
   {
     id: 'usa-standard',
     name: 'USA Standard Shipping',
-    url: 'http://106.53.210.204:8082/trackIndex.htm',
-    urls: ['http://106.53.210.204:8082/trackIndex.htm', 'http://www.jzgjgyl.com/track.php?number'],
+    url: 'http://159.75.202.229:8082/trackIndex.htm',
+    urls: ['http://159.75.202.229:8082/trackIndex.htm', 'http://tms.lingdong56.com:8082/trackIndex.htm', 'http://106.53.210.204:8082/trackIndex.htm', 'http://www.jzgjgyl.com/track.php?number'],
     description: 'USPS website updates only after arrival in US (approx 2-3 weeks). Track here for updates within China.',
     region: Region.NORTH_AMERICA,
     flag: '🇺🇸',
@@ -34,7 +34,8 @@ export const CARRIERS: Carrier[] = [
   {
     id: 'uk-standard',
     name: 'UK Standard Shipping',
-    url: 'http://120.77.221.225:8082/trackIndex.htm',
+    url: 'http://47.112.229.142:8082/trackIndex.htm',
+    urls: ['http://47.112.229.142:8082/trackIndex.htm', 'http://106.55.5.75:8082/trackIndex.htm', 'http://120.77.221.225:8082/trackIndex.htm'],
     description: 'Track on Royal Mail after arrival in UK. Shipping usually takes 2-3 weeks.',
     region: Region.EUROPE,
     flag: '🇬🇧',
@@ -43,7 +44,8 @@ export const CARRIERS: Carrier[] = [
   {
     id: 'europe-standard',
     name: 'Europe Special Line',
-    url: 'http://106.55.5.75:8082/trackIndex.htm',
+    url: 'http://www.wgd-ex.com/track.aspx',
+    urls: ['http://www.wgd-ex.com/track.aspx', 'http://106.55.5.75:8082/trackIndex.htm'],
     description: 'DHL tracking updates after package arrives in Europe. Usually takes 2-3 weeks.',
     region: Region.EUROPE,
     flag: '🇪🇺',
@@ -51,12 +53,12 @@ export const CARRIERS: Carrier[] = [
   },
   {
     id: 'philippines-line',
-    name: 'Philippines Line',
+    name: 'Philippines, Singapore, Malaysia, Indonesia',
     url: 'http://120.77.221.225:8082/trackIndex.htm',
-    description: 'Dedicated tracking channel for shipments to Philippines.',
+    description: 'Dedicated tracking channel for shipments to Philippines, Singapore, Malaysia, and Indonesia.',
     region: Region.ASIA,
     flag: '🇵🇭',
-    tags: ['Philippines', 'Asia'],
+    tags: ['Philippines', 'Singapore', 'Malaysia', 'Indonesia', 'Asia'],
   },
   {
     id: 'australia-line',
@@ -157,5 +159,24 @@ export const CARRIERS: Carrier[] = [
     region: Region.ASIA,
     flag: '🇻🇳',
     tags: ['Vietnam', 'Asia', 'Best Inc'],
+  },
+  {
+    id: 'switzerland-line',
+    name: 'Switzerland Line',
+    url: 'http://47.112.229.142:8082/trackIndex.htm',
+    description: 'Dedicated tracking portal for Switzerland shipments.',
+    region: Region.EUROPE,
+    flag: '🇨🇭',
+    tags: ['Switzerland', 'Europe'],
+  },
+  {
+    id: 'norway-line',
+    name: 'Norway Line',
+    url: 'http://47.112.229.142:8082/trackIndex.htm',
+    urls: ['http://47.112.229.142:8082/trackIndex.htm', 'https://www.17track.net/'],
+    description: 'Dedicated tracking portal for Norway shipments.',
+    region: Region.EUROPE,
+    flag: '🇳🇴',
+    tags: ['Norway', 'Europe'],
   }
 ];
